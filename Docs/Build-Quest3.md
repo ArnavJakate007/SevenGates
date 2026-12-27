@@ -15,13 +15,21 @@
 | Android NDK installed | 27.0.12077973, 28.2.13676358 |
 | JDK | JAVA_HOME = C:\Program Files\Java\jdk-17 (path does not exist); `java` on PATH is C:\jdk-27 |
 | adb | not on PATH (platform-tools folder exists in the SDK) |
-| Meta Quest Developer Hub | not found |
+| Meta Quest Developer Hub | not found; no winget here and no scriptable download link. Install by hand from developers.meta.com |
 
-## Required SDK/NDK versions for UE 5.5.4
-TODO: not guessed. Read them from the installed engine (`Engine/Extras/Android` and
-`Engine/Platforms/Android/Config/Android_SDK.json`) or from Epic's UE 5.5 Android setup docs,
-then install exactly those. The installed NDKs (27.x, 28.x) are probably not the versions UE 5.5 expects,
-and JAVA_HOME points to a missing folder.
+## Required SDK/NDK versions for UE 5.5 (source: Epic docs, "Set Up Android SDK, NDK, and Android Studio using Turnkey", UE 5.5, read 2026-12-28)
+
+| Component | Required | On this machine |
+|---|---|---|
+| Android Studio | Koala 2024.1.2 | newer release (2025.2, bundled JDK 21); Turnkey may want its own |
+| Android SDK platform | 34 (min install 26) | android-34 present |
+| Build-tools | 34.0.0 | present |
+| NDK | r25b (25.1.8937393) | **installed 2026-12-28** from dl.google.com (sha1 B2E9B5AB2E1434A65FFD85780891878CF5C6FD92), alongside 27.x and 28.x |
+| JDK | OpenJDK 17.0.6 | **OpenJDK 17.0.21.1 (Microsoft build) installed at D:\tools\jdk-17** (C:\Program Files\Java needs admin) |
+| SDK command-line tools | needed by Turnkey | missing; Android Studio SDK Manager installs them |
+
+JAVA_HOME still points to the missing C:\Program Files\Java\jdk-17. No environment variables were changed.
+Fix: set JAVA_HOME=D:\tools\jdk-17, or set it in UE Project Settings > Platforms > Android SDK. Re-check with Platforms > Android in the editor once UE is installed.
 
 ## Developer mode, sideloading
 TODO: enable developer mode in the Meta Horizon phone app (Meta developer account: yes), connect Quest 3 by USB, accept the debugging prompt, check `adb devices`.

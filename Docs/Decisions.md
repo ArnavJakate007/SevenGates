@@ -25,18 +25,27 @@ See [Build-Quest3.md](Build-Quest3.md) for versions. UE 5.5.4 is not installed.
 ## MCP servers
 None installed. If one is added: read its source, record version and reason here, commit to git first.
 
-## Skills
-None installed yet. Planned (to be installed after reading each SKILL.md):
-1. unreal-engine-skills-for-claude-code@claude-plugins-official
-2. unreal-cpp-gameplay (gamedev-skills/awesome-gamedev-agent-skills)
-3. ue-cpp-foundations only (quodsoler pack)
+## Skills and MCP (2026-12-28) - HELD, version mismatch with UE 5.5.4
+The brief says to confirm each matches the UE version. Sources were read from git clones; none installed:
+
+| Item | Source commit | Targets | Verdict |
+|---|---|---|---|
+| unreal-engine-skills-for-claude-code (Epic) | EpicGames/unreal-engine-skills-for-claude-code-plugin 0e27bde | Needs editor plugins ModelContextProtocol + AllToolsets, drives the editor over MCP | Probably absent in 5.5.4. This is also the one allowed MCP server. Not installed. |
+| unreal-cpp-gameplay | gamedev-skills/awesome-gamedev-agent-skills 07bce98 | UE 5.9 | Mismatch. Not installed. |
+| ue-cpp-foundations v2.0.0 | quodsoler/unreal-engine-skills f3742d7 | UE 5.8 | Mismatch (deprecation notes cover 5.6-5.8). Not installed. |
+
+Waiting on user: install anyway (core C++ guidance mostly applies, but APIs may differ) or skip.
+
+## Android toolchain (2026-12-28)
+Installed NDK r25b and OpenJDK 17 per Epic docs for UE 5.5. See Build-Quest3.md.
 
 ## Step 9 result
 Not run (no engine).
 
 ## Open questions
-1. **Install UE 5.5.4.** Epic launcher is not installed. The recommended path is Meta's Oculus-VR fork, which needs your GitHub account linked to Epic. Or use the stock Epic build. Which one?
-2. **Android SDK/NDK/JDK** must be aligned to what UE 5.5.4 requires (see Build-Quest3.md).
-3. **Meta Quest Developer Hub** is not installed.
-4. **Plugin name check:** confirm `OculusXR` is the right Meta XR plugin name in 5.5.4.
-5. **Skills install:** `/plugin install` and `npx skills add` need an interactive session or your OK. Confirm.
+1. **Install UE 5.5.4** (Meta Oculus-VR fork needs GitHub linked to Epic, or stock Epic build via launcher).
+2. **Skills/MCP version mismatch**: all three target UE 5.8-5.9. Install anyway or skip?
+3. **Meta Quest Developer Hub** needs a manual install.
+4. **JAVA_HOME** fix (see Build-Quest3.md).
+5. **Android Studio** is newer than Epic's Koala; let Turnkey decide after the engine is installed.
+6. **Plugin name check:** confirm OculusXR is right for 5.5.4.
