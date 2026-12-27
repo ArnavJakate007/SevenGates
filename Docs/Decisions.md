@@ -58,3 +58,10 @@ Not run (no engine).
 4. Meta Quest Developer Hub needs a manual install.
 5. JAVA_HOME fix (see Build-Quest3.md).
 6. Confirm MetaXR plugin name in 5.8.
+
+## 2026-12-28 - Decision: UE 5.8 + Meta XR plugin v210 (user confirmed)
+- User started installing UE 5.9.0, then chose 5.8 after learning Meta XR plugin v210 (2026-12-10) lists "UE version 5.8.0" as its requirement. Source: developers.meta.com/vr/downloads/package/unreal-engine-5-integration.
+- Install path: Epic Games Launcher build of UE 5.8 + Meta XR plugin v210 (Meta's fork not needed for v1).
+- UE 5.9 is not used for this project. It can stay installed side by side.
+- Known limits on this path (Meta v210 notes): runtime changes to Fixed Foveated Rendering unsupported on 5.7+; Dynamic Resolution, Mobile Subpass Bloom, Mobile VR TAA need Meta's fork.
+- Still held: unreal-cpp-gameplay (targets 5.9) and Epic MCP plugin (docs are 5.9).
