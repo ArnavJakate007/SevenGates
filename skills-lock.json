@@ -6,6 +6,13 @@
       "skillPath": "skills/ue-cpp-foundations/SKILL.md",
       "source": "quodsoler/unreal-engine-skills",
       "sourceType": "github"
+    },
+    "unreal-cpp-gameplay": {
+      "commit": "07bce98d05ba2a91b191a1e5fc543d9ea53dc6d1",
+      "computedHash": "2cfa32ccb1385377b539490be53a7129256799e6098204096f8e28cfea34c42a",
+      "skillPath": "skills/unreal/unreal-cpp-gameplay/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
     }
   },
   "version": 2

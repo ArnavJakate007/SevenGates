@@ -40,7 +40,7 @@ Sources read from git clones before install.
 | Item | Source commit | Targets | Status |
 |---|---|---|---|
 | ue-cpp-foundations v2.0.0 | quodsoler/unreal-engine-skills f3742d7 | UE 5.8 | **INSTALLED** to .claude/skills (npx skills add ... --skill ue-cpp-foundations --agent claude-code; Gen Safe, Socket 0 alerts, Snyk Low). Recorded in skills-lock.json. |
-| unreal-cpp-gameplay | gamedev-skills/awesome-gamedev-agent-skills 07bce98 | UE 5.9 | HELD: one version above 5.8. Awaiting user decision. |
+| unreal-cpp-gameplay | gamedev-skills/awesome-gamedev-agent-skills 07bce98 | UE 5.9 | **INSTALLED 2026-12-28** at user request, knowing it targets 5.9 and the project is 5.8 (verify APIs against 5.8). Scan: Gen Safe, Socket 0 alerts, Snyk Low. |
 | unreal-engine-skills-for-claude-code (Epic) | EpicGames/unreal-engine-skills-for-claude-code-plugin 0e27bde | Needs ModelContextProtocol + AllToolsets editor plugins (docs are 5.9, marked Experimental) | HELD: not confirmed in 5.8. Also the one allowed MCP server. Awaiting user decision. |
 
 Git was committed before any of this ran (ca9bb3d, 0859747).
@@ -53,7 +53,7 @@ Not run (no engine).
 
 ## Open questions
 1. **Install UE 5.8** (needs your Epic account). Meta fork (needs GitHub linked to Epic + Meta developer account) or Epic build via launcher plus Meta XR plugin?
-2. unreal-cpp-gameplay (5.9) and Epic MCP plugin: install anyway, or skip?
+2. Epic MCP plugin: wait until UE 5.8 is installed, then check for ModelContextProtocol + AllToolsets.
 3. Android: Turnkey wants a clean machine. Keep existing Android Studio/SDK and try Turnkey -BestAvailable, or reset?
 4. Meta Quest Developer Hub needs a manual install.
 5. JAVA_HOME fix (see Build-Quest3.md).
@@ -64,4 +64,4 @@ Not run (no engine).
 - Install path: Epic Games Launcher build of UE 5.8 + Meta XR plugin v210 (Meta's fork not needed for v1).
 - UE 5.9 is not used for this project. It can stay installed side by side.
 - Known limits on this path (Meta v210 notes): runtime changes to Fixed Foveated Rendering unsupported on 5.7+; Dynamic Resolution, Mobile Subpass Bloom, Mobile VR TAA need Meta's fork.
-- Still held: unreal-cpp-gameplay (targets 5.9) and Epic MCP plugin (docs are 5.9).
+- Installed at user request: unreal-cpp-gameplay (5.9-targeted). Still held, per user: Epic MCP plugin until the 5.8 editor shows whether it exists.
