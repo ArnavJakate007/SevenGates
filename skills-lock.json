@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "ue-cpp-foundations": {
+      "commit": "f3742d7b688690810df369802b90430324e380b9",
+      "computedHash": "db3b38271db3b74179c970b0f7179c3475916835bfc39365ef1d90c689140c35",
+      "skillPath": "skills/ue-cpp-foundations/SKILL.md",
+      "source": "quodsoler/unreal-engine-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -4,7 +4,7 @@
 
 | Tool | Status / version |
 |---|---|
-| Unreal Engine 5.5.4 | **NOT INSTALLED** (Epic launcher not present either) |
+| Unreal Engine 5.8 | **NOT INSTALLED** (Epic launcher not present either) |
 | Git | 2.52.0.windows.1 |
 | Git LFS | 3.7.1 |
 | Node.js | v22.20.0 |
@@ -17,7 +17,8 @@
 | adb | not on PATH (platform-tools folder exists in the SDK) |
 | Meta Quest Developer Hub | not found; no winget here and no scriptable download link. Install by hand from developers.meta.com |
 
-## Required SDK/NDK versions for UE 5.5 (source: Epic docs, "Set Up Android SDK, NDK, and Android Studio using Turnkey", UE 5.5, read 2026-12-28)
+## Android toolchain
+Version changed to UE 5.8 on 2026-12-28. The table below came from Epic's UE 5.5 docs and Meta's page (NDK 25.1.8937393, min API 32, target API 34, valid for UE 5.5 and later). Epic's 5.8 docs say Turnkey installs the SDK/NDK/JDK versions verified for the engine. Treat the table as provisional and re-check Platforms > SDK Management > Android once the engine is installed.
 
 | Component | Required | On this machine |
 |---|---|---|

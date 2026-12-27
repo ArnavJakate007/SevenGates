@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.5",
+	"EngineAssociation": "5.8",
 	"Category": "",
 	"Description": "Seven Gates VR - Meta Quest 3",
 	"Modules": [
@@ -13,7 +13,7 @@
 	],
 	"Plugins": [
 		{ "Name": "OpenXR", "Enabled": true },
-		{ "Name": "OculusXR", "Enabled": true },
+		{ "Name": "MetaXR", "Enabled": true },
 		{ "Name": "OculusVR", "Enabled": false }
 	],
 	"TargetPlatforms": [ "Windows", "Android" ]

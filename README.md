@@ -1,6 +1,6 @@
 # Seven Gates VR
 
-Unreal Engine 5.5.4 (C++) VR game for Meta Quest 3. Learning project, possible commercial release later.
+Unreal Engine 5.8 (C++) VR game for Meta Quest 3. Learning project, possible commercial release later.
 
 - Module: `SevenGatesVR`
 - Targets: `SevenGatesVR` (game), `SevenGatesVREditor` (editor)
